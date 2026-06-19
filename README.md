@@ -2,10 +2,6 @@
 
 A production-minded Spring Boot backend project built for a fresher Java developer resume: MySQL persistence, JWT authentication, role-based access, cart checkout, inventory locking, Flyway migrations, tests, Actuator health checks, and Docker deployment.
 
-## Resume Pitch
-
-Built a Spring Boot e-commerce backend with JWT authentication, MySQL/JPA persistence, Flyway migrations, role-based admin APIs, cart checkout, transactional order placement, and pessimistic inventory locking to prevent overselling.
-
 ## What Makes It Stand Out
 
 - **Spring Boot 3 + Java 21** with clean controller, service, repository, entity layering.
@@ -85,9 +81,6 @@ Use this account to create products through the admin-only product endpoint.
 
 Example requests are in [docs/API_EXAMPLES.md](docs/API_EXAMPLES.md).
 
-## How To Explain It In An Interview
-
-The application separates HTTP controllers from business services and persistence repositories. Authentication is stateless: users login once, receive a JWT, and send it as a Bearer token for protected APIs. During checkout, the service opens a transaction, locks each product row, verifies stock, reduces inventory, creates order records, and clears the cart. That prevents two users from buying the last item at the same time.
 
 ## Cloud Deployment Notes
 
